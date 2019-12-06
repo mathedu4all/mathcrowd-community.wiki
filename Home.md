@@ -1,4 +1,9 @@
-# 向网站开发和社区运作提出建议
+# 向网站开发和社区运作提出建议或寻求帮助
+
+
+> 针对 BHCexam 的建议或咨询，请移步 [bhcexam wiki](https://github.com/mathedu4all/bhcexam/wiki);
+
+> 针对 试题导出CSS样式 的建议或咨询，请移步 [mathcrowd-css wiki](https://github.com/mathedu4all/mathcrowd-css/wiki).
 
 ## 需要具备什么条件:
 
